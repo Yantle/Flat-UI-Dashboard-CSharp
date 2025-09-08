@@ -1,0 +1,21 @@
+C:\Users\Yandisa\source\repos\UI design\Flat UI Design Dashboard\Flat UI Design Dashboard\bin\Debug\net8.0-windows\Flat UI Design Dashboard.exe
+C:\Users\Yandisa\source\repos\UI design\Flat UI Design Dashboard\Flat UI Design Dashboard\bin\Debug\net8.0-windows\Flat UI Design Dashboard.deps.json
+C:\Users\Yandisa\source\repos\UI design\Flat UI Design Dashboard\Flat UI Design Dashboard\bin\Debug\net8.0-windows\Flat UI Design Dashboard.runtimeconfig.json
+C:\Users\Yandisa\source\repos\UI design\Flat UI Design Dashboard\Flat UI Design Dashboard\bin\Debug\net8.0-windows\Flat UI Design Dashboard.dll
+C:\Users\Yandisa\source\repos\UI design\Flat UI Design Dashboard\Flat UI Design Dashboard\bin\Debug\net8.0-windows\Flat UI Design Dashboard.pdb
+C:\Users\Yandisa\source\repos\UI design\Flat UI Design Dashboard\Flat UI Design Dashboard\obj\Debug\net8.0-windows\Flat_UI_Design_Dashboard.Form1.resources
+C:\Users\Yandisa\source\repos\UI design\Flat UI Design Dashboard\Flat UI Design Dashboard\obj\Debug\net8.0-windows\Flat_UI_Design_Dashboard.Properties.Resources.resources
+C:\Users\Yandisa\source\repos\UI design\Flat UI Design Dashboard\Flat UI Design Dashboard\obj\Debug\net8.0-windows\Flat UI Design Dashboard.csproj.GenerateResource.cache
+C:\Users\Yandisa\source\repos\UI design\Flat UI Design Dashboard\Flat UI Design Dashboard\obj\Debug\net8.0-windows\Flat UI Design Dashboard.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Yandisa\source\repos\UI design\Flat UI Design Dashboard\Flat UI Design Dashboard\obj\Debug\net8.0-windows\Flat UI Design Dashboard.AssemblyInfoInputs.cache
+C:\Users\Yandisa\source\repos\UI design\Flat UI Design Dashboard\Flat UI Design Dashboard\obj\Debug\net8.0-windows\Flat UI Design Dashboard.AssemblyInfo.cs
+C:\Users\Yandisa\source\repos\UI design\Flat UI Design Dashboard\Flat UI Design Dashboard\obj\Debug\net8.0-windows\Flat UI Design Dashboard.csproj.CoreCompileInputs.cache
+C:\Users\Yandisa\source\repos\UI design\Flat UI Design Dashboard\Flat UI Design Dashboard\obj\Debug\net8.0-windows\Flat UI Design Dashboard.dll
+C:\Users\Yandisa\source\repos\UI design\Flat UI Design Dashboard\Flat UI Design Dashboard\obj\Debug\net8.0-windows\refint\Flat UI Design Dashboard.dll
+C:\Users\Yandisa\source\repos\UI design\Flat UI Design Dashboard\Flat UI Design Dashboard\obj\Debug\net8.0-windows\Flat UI Design Dashboard.pdb
+C:\Users\Yandisa\source\repos\UI design\Flat UI Design Dashboard\Flat UI Design Dashboard\obj\Debug\net8.0-windows\Flat UI Design Dashboard.genruntimeconfig.cache
+C:\Users\Yandisa\source\repos\UI design\Flat UI Design Dashboard\Flat UI Design Dashboard\obj\Debug\net8.0-windows\ref\Flat UI Design Dashboard.dll
+C:\Users\Yandisa\source\repos\UI design\Flat UI Design Dashboard\Flat UI Design Dashboard\bin\Debug\net8.0-windows\CircularProgressBar.dll
+C:\Users\Yandisa\source\repos\UI design\Flat UI Design Dashboard\Flat UI Design Dashboard\bin\Debug\net8.0-windows\WinFormAnimation.dll
+C:\Users\Yandisa\source\repos\UI design\Flat UI Design Dashboard\Flat UI Design Dashboard\obj\Debug\net8.0-windows\Flat UI Design Dashboard.csproj.AssemblyReference.cache
+C:\Users\Yandisa\source\repos\UI design\Flat UI Design Dashboard\Flat UI Design Dashboard\obj\Debug\net8.0-windows\Flat UI .A790925C.Up2Date
